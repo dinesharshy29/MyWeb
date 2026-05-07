@@ -1,0 +1,83 @@
+/* ── Daily Discovery ── */
+.discovery-tabs { display: flex; gap: 10px; padding: 0 32px 20px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.discovery-tab { display: flex; align-items: center; gap: 6px; padding: 10px 20px; border-radius: 24px; background: var(--bg-tertiary); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+.discovery-tab:hover { border-color: var(--accent-primary); }
+.discovery-tab--active { background: var(--tab-gradient); color: #fff; border-color: transparent; box-shadow: 0 4px 16px rgba(0,0,0,0.3); }
+.discovery-refresh { padding: 0 32px 20px; }
+.discovery-refresh-btn { display: flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 20px; background: rgba(30,215,96,0.1); color: var(--accent-primary); border: 1px solid rgba(30,215,96,0.2); font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.discovery-refresh-btn:hover { background: var(--accent-primary); color: #000; }
+
+/* ── Time Machine ── */
+.time-machine-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 14px; padding: 0 32px 32px; }
+.time-card { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 24px 16px; border-radius: 16px; background: var(--bg-tertiary); border: 2px solid transparent; cursor: pointer; transition: all 0.3s; }
+.time-card:hover { border-color: #f2994a; transform: translateY(-4px); }
+.time-card--active { background: linear-gradient(135deg, #f2994a, #f2c94c); border-color: transparent; }
+.time-card--active .time-card-label { color: #000; }
+.time-card-emoji { font-size: 2rem; }
+.time-card-label { font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); }
+.time-timeline { padding: 0 32px 32px; }
+.time-timeline-list { display: flex; flex-direction: column; gap: 4px; position: relative; padding-left: 20px; }
+.time-timeline-list::before { content: ''; position: absolute; left: 9px; top: 0; bottom: 0; width: 2px; background: var(--border-subtle); }
+.time-timeline-item { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 8px; cursor: pointer; transition: background 0.2s; position: relative; }
+.time-timeline-item:hover { background: var(--bg-hover); }
+.time-timeline-dot { position: absolute; left: -15px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-primary); }
+.time-timeline-img { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; }
+.time-timeline-name { font-size: 0.85rem; font-weight: 600; }
+.time-timeline-artist { font-size: 0.75rem; color: var(--text-secondary); }
+
+/* ── Story Playlist ── */
+.story-theme-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; padding: 0 32px 32px; }
+.story-theme-card { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 16px; border-radius: 16px; background: var(--bg-tertiary); border: 2px solid transparent; cursor: pointer; transition: all 0.3s; text-align: center; }
+.story-theme-card:hover { border-color: #8e2de2; transform: translateY(-4px); }
+.story-theme-card--active { background: linear-gradient(135deg, #8e2de2, #4a00e0); border-color: transparent; color: #fff; }
+.story-theme-emoji { font-size: 2rem; }
+.story-theme-card strong { font-size: 0.9rem; }
+.story-theme-card p { font-size: 0.75rem; color: var(--text-secondary); margin: 0; }
+.story-theme-card--active p { color: rgba(255,255,255,0.8); }
+.story-custom { padding: 0 32px 32px; }
+.story-custom h3 { font-size: 1rem; font-weight: 600; margin-bottom: 12px; color: var(--text-secondary); }
+.story-chapters { padding: 0 32px; }
+.story-chapter { margin-bottom: 32px; }
+.story-chapter-header { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.story-chapter-num { width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, #8e2de2, #4a00e0); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.85rem; }
+.story-chapter-header h3 { font-size: 1rem; font-weight: 700; }
+.story-chapter-count { margin-left: auto; font-size: 0.75rem; color: var(--text-tertiary); }
+.story-chapter-songs { display: flex; flex-direction: column; gap: 4px; }
+.story-song-item { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 8px; cursor: pointer; transition: background 0.2s; }
+.story-song-item:hover { background: var(--bg-hover); }
+.story-song-item--active { background: rgba(30,215,96,0.08); }
+.story-song-item--active .story-song-name { color: var(--accent-primary); }
+.story-song-img { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; }
+.story-song-info { flex: 1; min-width: 0; }
+.story-song-name { font-size: 0.85rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.story-song-artist { font-size: 0.75rem; color: var(--text-secondary); }
+.story-song-play { width: 32px; height: 32px; border-radius: 50%; background: var(--bg-tertiary); display: flex; align-items: center; justify-content: center; color: var(--text-primary); }
+
+/* ── Dream Playlist ── */
+.dream-hero { min-height: 200px; }
+.dream-stars { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.dream-star { position: absolute; width: 3px; height: 3px; background: #fff; border-radius: 50%; animation: twinkle 3s infinite ease-in-out; }
+@keyframes twinkle { 0%,100% { opacity: 0.2; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.2); } }
+.dream-input { border-color: rgba(255,255,255,0.1); }
+.dream-scenarios-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; padding: 0 32px 32px; }
+.dream-scenario-chip { display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-radius: 12px; background: var(--bg-tertiary); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 0.85rem; cursor: pointer; transition: all 0.2s; text-align: left; width: 100%; }
+.dream-scenario-chip:hover { background: var(--bg-hover); color: var(--text-primary); border-color: rgba(255,255,255,0.2); }
+.dream-scenario-emoji { font-size: 1.2rem; }
+.dream-loading { color: rgba(255,255,255,0.6); }
+
+/* ── Global Music Map ── */
+.global-map-container { padding: 0 32px 24px; }
+.global-map-visual, .friends-map-visual { position: relative; width: 100%; height: 300px; background: radial-gradient(ellipse at center, #1a2a3a 0%, #0a0a15 100%); border-radius: 16px; overflow: hidden; border: 1px solid var(--border-subtle); }
+.map-grid-overlay { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent, transparent 49px, rgba(255,255,255,0.03) 50px), repeating-linear-gradient(90deg, transparent, transparent 49px, rgba(255,255,255,0.03) 50px); pointer-events: none; }
+.map-pin, .friend-pin { position: absolute; transform: translate(-50%, -50%); cursor: pointer; z-index: 5; transition: all 0.3s; }
+.map-pin:hover, .friend-pin:hover { z-index: 10; transform: translate(-50%, -50%) scale(1.3); }
+.map-pin-emoji { font-size: 1.3rem; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5)); }
+.map-pin-pulse { position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--pin-color); animation: pingPulse 2s infinite; }
+@keyframes pingPulse { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(2.5); opacity: 0; } }
+.map-pin--active .map-pin-emoji { transform: scale(1.3); }
+.global-country-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; padding: 0 32px 32px; }
+.global-country-card { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-radius: 10px; background: var(--bg-tertiary); border: 1px solid transparent; cursor: pointer; transition: all 0.2s; }
+.global-country-card:hover { border-color: var(--country-color); }
+.global-country-card--active { background: rgba(255,255,255,0.1); border-color: var(--country-color); }
+.global-country-emoji { font-size: 1.3rem; }
+.global-country-name { font-size: 0.8rem; font-weight: 600; }
